@@ -9,10 +9,10 @@ A 3D dreidel that spins and wanders across any website, trailing a gold ribbon a
 Add this one line to your page, just before `</body>`:
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/madacenter/mada-dreidel@v1/dreidel.js" async></script>
+<script src="https://madacenter.github.io/mada-dreidel/dreidel.js" async></script>
 ```
 
-That is all. The file is served straight from this GitHub repository (through the free jsDelivr network), so there is nothing to install or host.
+That is all. The file is served straight from this GitHub repository (GitHub Pages), so there is nothing to install or host. When we improve the dreidel here, your site gets the new one by itself.
 
 - The dreidel floats over the page. Clicks, links and scrolling pass through it.
 - It needs nothing else from your site and does not change anything on it.
@@ -34,7 +34,7 @@ That is all. The file is served straight from this GitHub repository (through th
 Add these to the same line if you want them:
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/madacenter/mada-dreidel@v1/dreidel.js" data-size="200" data-trail="off" async></script>
+<script src="https://madacenter.github.io/mada-dreidel/dreidel.js" data-size="200" data-trail="off" async></script>
 ```
 
 | Option | What it does |
@@ -44,7 +44,7 @@ Add these to the same line if you want them:
 
 ## Host the file yourself
 
-If you would rather not load it from jsDelivr:
+If you would rather keep your own copy (it then stays exactly as you downloaded it):
 
 1. Download [`dreidel.js`](dreidel.js) from this repository (open the file, then the download button).
 2. Upload it to your own website, next to your pages.
