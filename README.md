@@ -1,6 +1,6 @@
 # MADA spinning dreidel
 
-A 3D dreidel that spins and wanders across any website, trailing a gold ribbon and sparkles. Its path and pace keep changing, the spin runs down, and about every 45 seconds it falls over, lies a moment, and gets back up.
+A 3D dreidel that spins and wanders across any website, trailing a gold ribbon and sparkles. Its path and pace keep changing, the spin runs down, and at random moments (every 20 seconds to a minute or so) it falls over, lies a moment, and gets back up.
 
 **See it:** https://madacenter.github.io/mada-dreidel/
 
